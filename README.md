@@ -319,8 +319,7 @@ entre blocos de fala e streaming no reconhecimento de fala, onde estão 74% da l
 
 ## Autores
 
-**Jordan Zitzke Pinho**, Mestre em Engenharia de Computação (FURG, 2026)
-**Andrew Flores Brongar**, coautor do TCC e dos artigos
+**Andrew Flores Brongar** · **Jordan Zitzke Pinho**
 
 Orientação: Profª Dra. Regina Barwaldt · Coorientação: Profª Dra. Gisele Moraes Simas. Grupo de Pesquisa em
 Informática na Educação, Centro de Ciências Computacionais (C3), FURG.
